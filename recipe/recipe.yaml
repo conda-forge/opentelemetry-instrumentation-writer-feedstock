@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: opentelemetry-instrumentation-writer
-  version: "0.63.1"
+  version: "0.64.0"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/${{ name[0] }}/${{ name }}/opentelemetry_instrumentation_writer-${{ version }}.tar.gz
-  sha256: 06b8e08bfc2003830026a9ac5455d3ea3ba48cac3adb49289be441a3260e8290
+  sha256: d299e3723ce58174e0f2ea02dc2185c7935fa8783a4a2d984534c3edc9854a46
 
 build:
   number: 0
